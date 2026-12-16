@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T05:18:21.259Z",
+  "fetchedAt": "2026-12-16T23:16:17.486Z",
   "syncVersion": 2,
   "current": [
     {
@@ -176,6 +176,49 @@
       }
     },
     {
+      "id": "recfIjKkl4sl1Wv1d",
+      "createdTime": "2026-12-16T21:53:43.000Z",
+      "fields": {
+        "Show": "An Improvised Christmas Carol",
+        "Venue Link": [
+          "recQWJf9Yl5OzPvk3"
+        ],
+        "Producer Links": [
+          "recPRrVqhUX23t0c1"
+        ],
+        "Status": "Active",
+        "Show Graphic": [
+          {
+            "id": "attuqz48PPlUYxqQN",
+            "width": 1080,
+            "height": 1350,
+            "url": "/assets/shows/attuqz48PPlUYxqQN.jpg",
+            "filename": "33-a-christmas-carol-by-charles-dickens-dave-morris-and-you.jpg",
+            "size": 70320,
+            "type": "image/jpeg",
+            "thumbnails": {
+              "small": {
+                "url": "/assets/shows/attuqz48PPlUYxqQN.jpg"
+              },
+              "large": {
+                "url": "/assets/shows/attuqz48PPlUYxqQN.jpg"
+              },
+              "full": {
+                "url": "/assets/shows/attuqz48PPlUYxqQN.jpg"
+              }
+            }
+          }
+        ],
+        "Ticket Link": "https://www.eventbrite.com/e/a-christmas-carol-tickets-2003115488348",
+        "Date": "2026-12-18T02:30:00.000Z",
+        "Type": [
+          "Improv"
+        ],
+        "Venue": "Intrepid Studio Theatre",
+        "Producer": "Paper Street Theatre"
+      }
+    },
+    {
       "id": "recHCC4kLlRUkakqq",
       "createdTime": "2026-12-15T01:58:39.000Z",
       "fields": {
@@ -259,6 +302,49 @@
         ],
         "Venue": "The Vicious Poodle",
         "Producer": "Gay AF Comedy"
+      }
+    },
+    {
+      "id": "recY8AWNwclKyTaBm",
+      "createdTime": "2026-12-16T21:53:43.000Z",
+      "fields": {
+        "Show": "An Improvised Christmas Carol",
+        "Venue Link": [
+          "recQWJf9Yl5OzPvk3"
+        ],
+        "Producer Links": [
+          "recPRrVqhUX23t0c1"
+        ],
+        "Status": "Active",
+        "Show Graphic": [
+          {
+            "id": "attJCgts95qV3iEph",
+            "width": 1080,
+            "height": 1350,
+            "url": "/assets/shows/attJCgts95qV3iEph.jpg",
+            "filename": "33-a-christmas-carol-by-charles-dickens-dave-morris-and-you.jpg",
+            "size": 70320,
+            "type": "image/jpeg",
+            "thumbnails": {
+              "small": {
+                "url": "/assets/shows/attJCgts95qV3iEph.jpg"
+              },
+              "large": {
+                "url": "/assets/shows/attJCgts95qV3iEph.jpg"
+              },
+              "full": {
+                "url": "/assets/shows/attJCgts95qV3iEph.jpg"
+              }
+            }
+          }
+        ],
+        "Ticket Link": "https://www.eventbrite.com/e/a-christmas-carol-tickets-2003115488348",
+        "Date": "2026-12-19T02:30:00.000Z",
+        "Type": [
+          "Improv"
+        ],
+        "Venue": "Intrepid Studio Theatre",
+        "Producer": "Paper Street Theatre"
       }
     },
     {
@@ -394,7 +480,7 @@
       "id": "recVmcc8UCTx8c9bc",
       "createdTime": "2026-12-15T01:58:42.000Z",
       "fields": {
-        "Show": "A Christmas Carol: By Charles Dickens, Dave Morris, and You!",
+        "Show": "An Improvised Christmas Carol",
         "Venue Link": [
           "recQWJf9Yl5OzPvk3"
         ],
@@ -609,7 +695,7 @@
       "id": "recxhvejxxdBR4Wcn",
       "createdTime": "2026-12-15T01:58:40.000Z",
       "fields": {
-        "Show": "OK DOPEStudent Showcase: Beginners Stand-up",
+        "Show": "OK DOPE: Student Showcase: Beginners Stand-up [SOLD OUT]",
         "Venue Link": [
           "reckVMUT5OWSICIvV"
         ],
